@@ -1,1 +1,9 @@
-./test.cpp  
+test.cpp  
+a.out
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+lab9
+main
+main.dSYM
